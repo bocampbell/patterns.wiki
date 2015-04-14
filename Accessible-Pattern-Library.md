@@ -11,4 +11,4 @@ We can add code
 I can add images but only from a URL
 ![Smarter image](https://github.com/bocampbell/patterns/blob/gh-pages/images/142275369.jpg)
 
-<iframe src="https://rawgit.com/bocampbell/patterns/master/Flexbox/flexbox.html"></iframe>
+<iframe width="560" height="315" src="https://rawgit.com/bocampbell/patterns/master/Flexbox/flexbox.html" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
