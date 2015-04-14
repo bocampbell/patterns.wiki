@@ -9,5 +9,4 @@ We can add code
 </html>`
 
 I can add images but only from a URL
-
-
+https://github.com/bocampbell/patterns/blob/gh-pages/images/142275369.jpg
