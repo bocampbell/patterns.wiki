@@ -8,3 +8,6 @@ We can add code
 <body></body>
 </html>`
 
+I can add images but only from a URL
+
+
