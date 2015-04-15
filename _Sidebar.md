@@ -1,2 +1,1 @@
-Side Bar Test
-Links here?
+* [Home](https://github.com/bocampbell/patterns/wiki/Accessible-Pattern-Library)
